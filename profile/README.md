@@ -21,7 +21,7 @@ Explore the real workflows churches use every week:
 
 **People & families → Groups → Events & attendance → Giving & financial tracking → Volunteers → Reports**
 
-→ [Try the live demo](https://churchcrm.io/demo.html?utm_source=github&utm_medium=referral&utm_campaign=github_content&utm_content=org_profile_demo) · [Install ChurchCRM](https://churchcrm.io/install.html?utm_source=github&utm_medium=referral&utm_campaign=github_content&utm_content=org_profile_install) · [Read the documentation](https://docs.churchcrm.io/)
+→ [Try the live demo](https://churchcrm.io/demo.html?utm_source=github&utm_medium=referral&utm_campaign=github_content&utm_content=org_profile_demo) · [Install ChurchCRM](https://churchcrm.io/install.html?utm_source=github&utm_medium=referral&utm_campaign=github_content&utm_content=org_profile_install) · [Run it with Docker](https://docs.churchcrm.io/installation/docker) · [Read the documentation](https://docs.churchcrm.io/)
 
 ChurchCRM is self-hosted and community-maintained. The repositories below are here for contributors, administrators, and anyone who wants to inspect or improve the project.
 
@@ -32,7 +32,6 @@ ChurchCRM is self-hosted and community-maintained. The repositories below are he
 | Repo | What it is | Who it's for |
 |------|-----------|--------------|
 | [**CRM**](https://github.com/ChurchCRM/CRM) | The main ChurchCRM application — PHP/Slim 4 backend, Tabler + Bootstrap 5 UI, Propel ORM, Cypress tests | Developers contributing features, bug fixes, and tests |
-| [**Docker**](https://github.com/ChurchCRM/Docker) | Standalone Docker Compose setup for self-hosting ChurchCRM | System admins and self-hosters who want a containerized deployment outside of the main repo |
 
 ### Web Presence
 
@@ -62,7 +61,8 @@ churchcrm.io          ←  public marketing website (ChurchCRM.io repo)
                                                          ├─ core plugins  (src/plugins/core/)
                                                          └─ community plugins  (community-plugin-hello-world as template)
 
-Self-hosting → Docker repo  (standalone Compose setup, separate from dev containers in CRM)
+Docker self-hosting → docs.churchcrm.io/installation/docker
+Docker images and production Compose → github.com/ChurchCRM/CRM/tree/master/docker
 Church website integration → WordPress-ChurchCRM-Calendar repo
 ```
 
